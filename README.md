@@ -23,3 +23,7 @@ Visualization: Advanced Dynamic Dashboards
 The June Slump: Identified a significant month-over-month decline in June, triggering a recommendation for mid-year clearance campaigns.
 
 SKU Velocity: 26% of top-tier sales are driven by a single SKU (JNE3797-KR-L), enabling precision inventory management.
+
+Screenshot:
+![Dashboard](https://your-link-here)
+
